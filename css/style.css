@@ -79,3 +79,25 @@ header {
 header h1 {
     font-size: 28px;
 }
+.filtres {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 24px;
+}
+.grille {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+}
+.grille article {
+    width: 100%;
+    max-width: 260px;
+    background-color: #111;
+    padding: 16px;
+    border-radius: 8px;
+}
+
+img {
+    max-width: 100%;
+}
