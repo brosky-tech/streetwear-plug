@@ -130,3 +130,9 @@ button {
     text-transform: uppercase;
     transition: background-color 0.2s;
 }
+.contenu-masque {
+    display: none;
+}
+.contenu-masque.is-open {
+    display: block;
+}
