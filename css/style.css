@@ -101,3 +101,32 @@ header h1 {
 img {
     max-width: 100%;
 }
+.hero {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    min-height: 60vh;
+    background-color: #111;
+    border-radius: 8px;
+    padding: 40px 20px;
+}
+
+.hero h2 {
+    font-size: 40px;
+    letter-spacing: 2px;
+}
+.hero p {
+    max-width: 600px;
+}
+button {
+    background-color: #fff;
+    color: #000;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 4px;
+    font-size: 14px;
+    text-transform: uppercase;
+    transition: background-color 0.2s;
+}
