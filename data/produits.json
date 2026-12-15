@@ -1,0 +1,34 @@
+[ 
+    {
+       "nom":"Débardeur Corteiz",
+       "prix":35,
+       "image":"images/debardeur-corteiz.jpg",
+       "categorie":"T-shirt"  
+    },
+    {
+        
+       "nom": "Essentials Sweat",
+       "prix":95,
+       "image":"images/essentials-sweat.jpg",
+       "categorie":"Sweat à capuche"
+    },
+    {
+        
+       "nom": "Essentials Jogger",
+       "prix":80,
+       "image":"images/essentials-jogger.jpg",
+       "categorie":"Jogging"
+    },
+    {
+       "nom":"Débardeur Essentials",
+       "prix":35,
+       "image":"images/debardeur-essentials.jpg",
+       "categorie":"T-shirt"
+    },
+    {
+        "nom":"Corteiz Hoodie",
+        "prix":120,
+        "image":"images/corteiz-hoddies.jpg",
+        "categorie":"Sweat à capuche"
+    }
+]

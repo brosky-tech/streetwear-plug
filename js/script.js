@@ -12,4 +12,13 @@ if (bouton) {
         }
     });
 }
+async function chargerProduits() {
+    const response = await fetch("data/produits.json");
+    const produits = await response.json();
+
+    console.log(produits[0].nom) ;
+    produits.forEach(produit => console.log(produit.categorie));
+    }
+
+chargerProduits();
 
