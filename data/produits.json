@@ -13,11 +13,16 @@
        "categorie":"Sweat à capuche"
     },
     {
-        
+       "id": "jogger",
        "nom": "Essentials Jogger",
        "prix":80,
-       "image":"images/essentials-jogger.jpg",
-       "categorie":"Jogging"
+       "image":"images/essentials-pants-creme.jpg",
+       "categorie":"Jogging",
+       "couleurs":[
+            {"nom": "noir", "image": "images/essentials-pants-creme.jpg"},
+            {"nom": "gris", "image": "images/essentials-pants-gris.jpg"},
+            {"nom": "beige", "image": "images/essentials-pants-beige.jpg"}  
+       ]
     },
     {
        "nom":"Débardeur Essentials",
