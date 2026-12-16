@@ -148,3 +148,87 @@ header h1,
 header a {
     color: #EFE4D2;
 }
+.grille article h3 {
+    color: #EFE4D2;
+}
+.grille article p {
+    color: #B07D4F;
+}
+.photo {
+    display: none;
+}
+.photo.is-open {
+    display: block;
+}
+.pastilles {
+    display: flex;
+    gap: 8px;
+    margin-top: 16px;
+}
+.pastille {
+    width: 24px;
+    height: 24px;
+    border-radius: 0;
+    border: 2px solid #4A3426;
+    border-radius: 4px;
+}
+.pastille.noir {
+    background-color: #111111;
+}
+.pastille.gris {
+    background-color: #9E9E9E;
+}
+.pastille.is-open {
+    border-color: #B07D4F;
+}
+@media (max-width: 600px) {
+    header{
+        flex-direction: column;
+        text-align: center;
+        gap: 8px;
+        padding: 12px;
+        margin: 0 10px;
+    }
+    header h1 {
+        font-size: 20px;
+    }
+    nav li {
+        margin-right: 8px;
+    }
+    nav a,
+    .actions a {
+        font-size: 11px;
+    }
+    main {
+        padding: 10px;
+    }
+    h2 {
+        font-size: 18px;
+    }
+    p {
+        font-size: 14px;
+    }
+    .hero {
+        min-height: 0;
+        background-size: contain;
+        background-repeat: no-repeat;
+        background-position: top;
+        background-color: #171310;
+        padding-top: 36%;
+    }
+    button {
+        font-size: 11px;
+        padding: 6px 10px;
+    }
+    .grille {
+        justify-content: center;
+        gap: 12px;
+    }
+    .grille article {
+        max-width: 47%;
+        padding: 8px;
+    }
+    .grille article h3 {
+        font-size: 14px;
+    }
+}
