@@ -168,7 +168,7 @@ header a {
 .pastille {
     width: 24px;
     height: 24px;
-    border-radius: 0;
+    padding: 0;
     border: 2px solid #4A3426;
     border-radius: 4px;
 }
@@ -178,6 +178,12 @@ header a {
 .pastille.gris {
     background-color: #9E9E9E;
 }
+.pastille.beige {
+    background-color: #EFE4D8;
+}
+.pastille.blanc {
+    background-color: #FFFFFF;
+}
 .pastille.is-open {
     border-color: #B07D4F;
 }
@@ -185,13 +191,31 @@ header a {
     width: 100%;
     max-width: 400px;
     padding: 10px;
-    margin-bottom: 16 px;
-    border: 2px #3A271B;
+    margin-bottom: 16px;
+    border: 2px solid #3A271B;
     border-radius: 4px;
     font-size: 14px;
 }
 .cache {
     display: none;
+}
+.logos {
+   display: flex;
+   flex-wrap: nowrap;
+   gap: 8px;
+   margin-top: 24px;
+   justify-content: space-between;
+}
+.logo {
+    background-color: #2B1D14;
+    color: #EFE4D2;
+    padding: 8px;
+    border-radius: 8px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 0;
+    width: 23%;
+    height: auto;
 }
 @media (max-width: 600px) {
     header{
