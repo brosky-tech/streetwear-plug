@@ -181,6 +181,18 @@ header a {
 .pastille.is-open {
     border-color: #B07D4F;
 }
+#recherche {
+    width: 100%;
+    max-width: 400px;
+    padding: 10px;
+    margin-bottom: 16 px;
+    border: 2px #3A271B;
+    border-radius: 4px;
+    font-size: 14px;
+}
+.cache {
+    display: none;
+}
 @media (max-width: 600px) {
     header{
         flex-direction: column;
@@ -214,7 +226,10 @@ header a {
         background-repeat: no-repeat;
         background-position: top;
         background-color: #171310;
-        padding-top: 36%;
+        padding: 30% 20px 12px;
+    }
+    .hero p {
+        display: none;
     }
     button {
         font-size: 11px;

@@ -62,3 +62,26 @@ async function chargerProduits() {
 if (grille) {
     chargerProduits();
 }
+const recherche = document.querySelector("#recherche");
+const lienrecherche = document.querySelector("#lien-recherche");
+if (recherche) {
+    lienrecherche.addEventListener("click", (e)=> {
+        e.preventDefault();
+        recherche.classList.toggle("is-open");
+    });
+    recherche.addEventListener("keyup", (e) => {
+    const saisie = e.target.value.toUpperCase();
+    const cartes = document.querySelectorAll(".grille article");
+    cartes.forEach((carte) => {
+        const nom = carte.querySelector("h3").textContent.toUpperCase();
+
+        if (saisie === "") {
+            carte.classList.remove("cache");
+        } else if (nom === saisie) {
+           carte.classList.remove("cache");
+        } else { 
+            carte.classList.add("cache");
+        }
+    });
+});
+}
