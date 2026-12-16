@@ -6,11 +6,16 @@
        "categorie":"T-shirt"  
     },
     {
-        
+       "id": "sweat",
        "nom": "Essentials Sweat",
        "prix":95,
-       "image":"images/essentials-sweat.jpg",
-       "categorie":"Sweat à capuche"
+       "image": "images/essentials-hoodie-creme.jpg",
+       "categorie":"Sweat à capuche",
+       "couleurs":[
+        { "nom": "noir", "image": "images/essentials-hoodie-noir.jpg"},
+        { "nom": "gris", "image": "images/essentials-hoodie-gris.jpg"},
+        { "nom": "beige","image": "images/essentials-hoodie-creme.jpg"}
+       ]
     },
     {
        "id": "jogger",
@@ -19,9 +24,9 @@
        "image":"images/essentials-pants-creme.jpg",
        "categorie":"Jogging",
        "couleurs":[
-            {"nom": "noir", "image": "images/essentials-pants-creme.jpg"},
+            {"nom": "beige", "image": "images/essentials-pants-creme.jpg"},
             {"nom": "gris", "image": "images/essentials-pants-gris.jpg"},
-            {"nom": "beige", "image": "images/essentials-pants-beige.jpg"}  
+            {"nom": "noir", "image": "images/essentials-pants-noir.jpg"}  
        ]
     },
     {
@@ -30,10 +35,14 @@
        "image":"images/debardeur-essentials.jpg",
        "categorie":"T-shirt"
     },
-    {
+    {   "id": "ensemble",
         "nom":"Corteiz Hoodie",
         "prix":120,
-        "image":"images/corteiz-hoddies.jpg",
-        "categorie":"Sweat à capuche"
+        "image": "images/corteiz-ensemble-blanc.jpg",
+        "categorie":"Sweat à capuche",
+        "couleurs": [
+           { "nom": "blanc", "image": "images/corteiz-ensemble-blanc.jpg" },
+           { "nom": "noir", "image": "images/corteiz-ensemble-noir.jpg" }
+       ]
     }
 ]
