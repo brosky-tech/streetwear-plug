@@ -3,7 +3,7 @@ const bouton = document.querySelector("#btn-marques");
 const texte = document.querySelector("#texte-marques");
 
 if (bouton) {
-    bouton.addEventListener("click", function () {
+    bouton.addEventListener("click", () => {
         texte.classList.toggle("is-open");
         if (texte.classList.contains("is-open")) {
             bouton.textContent = "Masquer";
@@ -15,8 +15,8 @@ if (bouton) {
 const grille = document.querySelector(".grille");
 
 async function chargerProduits() {
-    const response = await fetch("data/produits.json");
-    const produits = await response.json();
+    const reponse = await fetch("data/produits.json");
+    const produits = await reponse.json();
 
     produits.forEach((produit) => {
         let photos = `<img src="${produit.image}" alt="${produit.nom}" />`;
@@ -63,7 +63,7 @@ if (grille) {
     chargerProduits();
 }
 const recherche = document.querySelector("#recherche");
-const lienrecherche = document.querySelector("#lien-recherche");
+const lienRecherche = document.querySelector("#lien-recherche");
 if (recherche) {
     lienrecherche.addEventListener("click", (e)=> {
         e.preventDefault();
