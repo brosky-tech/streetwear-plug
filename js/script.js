@@ -65,7 +65,7 @@ if (grille) {
 const recherche = document.querySelector("#recherche");
 const lienRecherche = document.querySelector("#lien-recherche");
 if (recherche) {
-    lienrecherche.addEventListener("click", (e)=> {
+    lienRecherche.addEventListener("click", (e)=> {
         e.preventDefault();
         recherche.classList.toggle("is-open");
     });
